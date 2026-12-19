@@ -1,0 +1,2 @@
+-- Exu script
+print("hola")
